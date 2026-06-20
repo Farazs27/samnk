@@ -1,0 +1,3 @@
+# Instagram content extractor dependencies
+# Install with:  pip install -r tools/requirements.txt
+instaloader>=4.10

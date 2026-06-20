@@ -1,0 +1,20 @@
+{
+  "username": "dominikasoltani",
+  "full_name": "Dominika Soltani",
+  "bio": "Lifestyle · Style · Travel ✨",
+  "profile_pic": "assets/feed/profile.jpg",
+  "followers": 0,
+  "external_url": null,
+  "fetched_at": 0,
+  "posts": [
+    {
+      "id": "ABC123",
+      "url": "https://www.instagram.com/p/ABC123/",
+      "caption": "Slow mornings and warm light ☕️",
+      "likes": 0,
+      "is_video": false,
+      "timestamp": 0,
+      "image": "assets/feed/ABC123.jpg"
+    }
+  ]
+}
